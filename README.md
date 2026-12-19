@@ -76,6 +76,6 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for small, evidence-backed changes and te
 
 ## License and provenance
 
-[MIT](LICENSE). These are revised editions of The Shop's locally maintained `ts-*` discipline instructions. This repository begins with the public subset; it contains no private repository history or internal harness hooks.
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) ([the-shop/mitnc](https://github.com/the-shop/mitnc)). These are revised editions of The Shop's locally maintained `ts-*` discipline instructions. This repository begins with the public subset; it contains no private repository history or internal harness hooks.
 
 `ts-elon` keeps its historical name and the five-step method it refers to. It implies no affiliation with or endorsement by Elon Musk. Agent Skills and TOON are separate projects; links identify the formats used, not an endorsement of this collection.
